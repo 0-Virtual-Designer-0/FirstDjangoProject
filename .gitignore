@@ -1,0 +1,24 @@
+# Virtual environment
+venv/
+env/
+
+# Python cache/bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# Django
+db.sqlite3
+*.log
+media/
+
+# Environment variables / secrets
+.env
+
+# Editor/OS junk
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Static files (if collected during deploy)
+staticfiles/
